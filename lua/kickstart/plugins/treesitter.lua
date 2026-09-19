@@ -25,6 +25,7 @@ return {
         'blade',
         'php',
         'javascript',
+        'typescript',
       }
 
       require('nvim-treesitter').install(parsers)
